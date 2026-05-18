@@ -40,7 +40,7 @@ function Dashboard() {
         try {
 
             const res = await axios.get(
-                "http://localhost:5000/api/goals",
+                "https://goaltrackerportal.onrender.com/api/goals",
                 {
                     headers: {
                         authorization: token
@@ -71,7 +71,7 @@ function Dashboard() {
         try {
 
             await axios.post(
-                "http://localhost:5000/api/goals/create",
+                "https://goaltrackerportal.onrender.com/api/goals/create",
 
                 {
                     title,
@@ -111,7 +111,7 @@ function Dashboard() {
 
             await axios.put(
 
-                `http://localhost:5000/api/goals/${goal._id}`,
+                `https://goaltrackerportal.onrender.com/api/goals/${goal._id}`,
 
                 {
                     achievement: goal.newAchievement,
@@ -147,7 +147,7 @@ function Dashboard() {
 
             await axios.put(
 
-                `http://localhost:5000/api/goals/approve/${id}`,
+                `https://goaltrackerportal.onrender.com/api/goals/approve/${id}`,
 
                 {},
 
@@ -179,7 +179,7 @@ function Dashboard() {
 
             await axios.put(
 
-                `http://localhost:5000/api/goals/unlock/${id}`,
+                `https://goaltrackerportal.onrender.com/api/goals/unlock/${id}`,
 
                 {},
 
